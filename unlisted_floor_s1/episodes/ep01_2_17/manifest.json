@@ -1,0 +1,112 @@
+{
+  "episode": "ep01",
+  "title": "2:17",
+  "arabic_title": "الطابق غير الموجود",
+  "season": 1,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 24,
+  "target_duration_sec": 105,
+  "logline": "Elevator stops at 02:17 showing FLOOR 0; Yasmine's voice calls; mirror silhouette lingers.",
+  "cast": [
+    "nadir",
+    "salma",
+    "yasmine",
+    "entity"
+  ],
+  "scenes": [
+    {
+      "id": "clock_216",
+      "duration": 2.0,
+      "type": "clock",
+      "text": "02:16",
+      "accent_red": false
+    },
+    {
+      "id": "clock_217",
+      "duration": 2.0,
+      "type": "clock",
+      "text": "02:17",
+      "accent_red": true
+    },
+    {
+      "id": "main_beat",
+      "duration": 101.0,
+      "type": "composite",
+      "bg": "assets/bgs/elevator_interior.png",
+      "char": "assets/chars/nadir/idle.png"
+    }
+  ],
+  "vo": [
+    {
+      "id": "ep01_01_salma_radio",
+      "speaker": "salma_radio",
+      "start": 5.5,
+      "text": "Are you nearly finished?"
+    },
+    {
+      "id": "ep01_02_nadir",
+      "speaker": "nadir",
+      "start": 8.0,
+      "text": "Almost. This thing is older than the building itself."
+    },
+    {
+      "id": "ep01_03_nadir",
+      "speaker": "nadir",
+      "start": 22.0,
+      "text": "Salma? Did you see that?"
+    },
+    {
+      "id": "ep01_04_salma_radio",
+      "speaker": "salma_radio",
+      "start": 25.0,
+      "text": "See what?"
+    },
+    {
+      "id": "ep01_05_salma_radio",
+      "speaker": "salma_radio",
+      "start": 34.0,
+      "text": "Nadir, don't leave the elevator."
+    },
+    {
+      "id": "ep01_06_yasmine_copy",
+      "speaker": "yasmine_copy",
+      "start": 39.0,
+      "text": "Nadir..."
+    },
+    {
+      "id": "ep01_07_nadir",
+      "speaker": "nadir",
+      "start": 43.0,
+      "text": "Yasmine?"
+    },
+    {
+      "id": "ep01_08_yasmine_copy",
+      "speaker": "yasmine_copy",
+      "start": 46.5,
+      "text": "You came back."
+    }
+  ],
+  "sfx": [
+    {
+      "file": "sfx/hum_217.wav",
+      "start": 0.0,
+      "volume": 0.3,
+      "loop": true
+    },
+    {
+      "file": "sfx/elevator_stop.wav",
+      "start": 4.0,
+      "volume": 0.85,
+      "loop": false
+    },
+    {
+      "file": "sfx/knock_signal.wav",
+      "start": 45.0,
+      "volume": 0.9,
+      "loop": false
+    }
+  ]
+}

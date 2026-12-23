@@ -1,0 +1,21 @@
+{
+  "series": "THE UNLISTED FLOOR",
+  "arabic_title": "الطابق غير الموجود",
+  "season": 1,
+  "next_season": "THE NEXT VOICE",
+  "genre": "Dark supernatural mystery / psychological thriller / suspense",
+  "format": {
+    "episodes": 10,
+    "duration_sec_range": [90, 120],
+    "resolution": [1080, 1920],
+    "visual_style": "Cinematic 3D Shadow Cartoon Animation"
+  },
+  "rules": {
+    "trigger_time": "02:17",
+    "open_window_sec": 17,
+    "knock_signal": "two_quick_pause_one_slow",
+    "yasmine_tell": "black_cord_bracelet_three_muted_red_knots_right_wrist",
+    "red_accent": "#C92830"
+  },
+  "cast": ["nadir", "salma", "hadi", "yasmine", "mariam", "entity"]
+}

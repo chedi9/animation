@@ -1,0 +1,62 @@
+{
+  "episode": "ep09",
+  "title": "THE WRONG VOICE",
+  "arabic_title": "الطابق غير الموجود",
+  "season": 1,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 24,
+  "target_duration_sec": 105,
+  "logline": "Fake Yasmine fails wrist check; knock signal leads to 19-year-old Yasmine; entity wears Nadir's face.",
+  "cast": [
+    "nadir",
+    "yasmine",
+    "entity"
+  ],
+  "scenes": [
+    {
+      "id": "clock_216",
+      "duration": 2.0,
+      "type": "clock",
+      "text": "02:16",
+      "accent_red": false
+    },
+    {
+      "id": "clock_217",
+      "duration": 2.0,
+      "type": "clock",
+      "text": "02:17",
+      "accent_red": true
+    },
+    {
+      "id": "main_beat",
+      "duration": 101.0,
+      "type": "composite",
+      "bg": "assets/bgs/floor_0_memory_hall.png",
+      "char": "assets/chars/nadir/idle.png"
+    }
+  ],
+  "vo": [],
+  "sfx": [
+    {
+      "file": "sfx/hum_217.wav",
+      "start": 0.0,
+      "volume": 0.3,
+      "loop": true
+    },
+    {
+      "file": "sfx/elevator_stop.wav",
+      "start": 4.0,
+      "volume": 0.85,
+      "loop": false
+    },
+    {
+      "file": "sfx/knock_signal.wav",
+      "start": 45.0,
+      "volume": 0.9,
+      "loop": false
+    }
+  ]
+}

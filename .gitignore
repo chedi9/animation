@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+episodes/*/_tmp/
+episodes/*/out/
+episodes/*/vo/*.mp3
+unlisted_floor_s1/episodes/*/_tmp/
+unlisted_floor_s1/episodes/*/out/
+unlisted_floor_s1/episodes/*/vo/*.mp3
+assets/staging/
+_teaser_tmp/
+*.mp4
+*.wav
+*.DS_Store
+.env
